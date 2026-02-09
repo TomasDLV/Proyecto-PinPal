@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build
+[Bb]in/
+[Oo]bj/
+_ReSharper*/
+*.nupkg
+*.log
+TestResults/
+
+# Packages
+packages/
+*.nuget.props
+*.nuget.targets
+
+# IIS / ASP.NET
+App_Data/
+
+# Rider
+.idea/
+
+# Node / tools (if aplican)
+node_modules/
+
+# Other
+*.zip
+*.7z
+*.bak
+*_ReSharper*/
